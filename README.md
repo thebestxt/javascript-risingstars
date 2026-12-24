@@ -26,6 +26,7 @@ An overview of the JavaScript landscape in 2025: trends about frontend, backend 
 - [Sebastien Lorber](https://sebastienlorber.com/)
 - [Seognil LC](https://github.com/seognil)
 - [Shigeto Yatani](https://www.facebook.com/vanxx2)
+- [Yuri Wen](https://github.com/thebestxt)
 - [王仕军](https://github.com/wangshijun)
 - [Yohei Ice](https://github.com/meltedice)
 

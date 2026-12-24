@@ -28,7 +28,8 @@
       "expo"
     ],
     "availableComments": [
-      "en"
+      "en",
+      "zh"
     ],
     "guest": "rwieruch"
   },
@@ -51,7 +52,8 @@
     "limit": 5,
     "count": 10,
     "availableComments": [
-      "en"
+      "en",
+      "zh"
     ],
     "guest": "slorber"
   },
@@ -64,7 +66,8 @@
     "limit": 10,
     "count": 20,
     "availableComments": [
-      "en"
+      "en",
+      "zh"
     ],
     "guest": "jherr"
   },
