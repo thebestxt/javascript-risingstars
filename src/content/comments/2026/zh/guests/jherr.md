@@ -3,6 +3,6 @@ id: jherr
 language: zh
 ---
 
-### Guest Writer: [Jack Herrington](https://www.pronextjs.dev/)
+### 特约作者： [Jack Herrington](https://www.pronextjs.dev/)
 
-Blue Collar Coder on [YouTube](https://youtube.com/c/JackHerrington)
+[YouTube](https://youtube.com/c/JackHerrington) 上的蓝领程序员。

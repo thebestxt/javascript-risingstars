@@ -3,4 +3,4 @@ id: introduction
 language: zh
 ---
 
-Welcome to the 11th edition of JavaScript Rising Stars!
+欢迎来到第 11 期 JavaScript 明日之星！

@@ -3,8 +3,9 @@ id: slorber
 language: zh
 ---
 
-### Guest Writer: [Sébastien Lorber](https://thisweekinreact.com)
+### 特约作者： [Sébastien Lorber](https://thisweekinreact.com)
 
-Sébastien runs [This Week in React](https://thisweekinreact.com/), keeping 45k+ React devs up to date.
+Sébastien 运营着 [This Week in React](https://thisweekinreact.com/)，帮助 45k+ React 开发者及时掌握最新动态。
 
-He’s also the lead maintainer of [Docusaurus](https://docusaurus.io/), working for Meta Open Source.
+他也是 [Docusaurus](https://docusaurus.io/) 的主要维护者，服务于 Meta Open Source。
+
